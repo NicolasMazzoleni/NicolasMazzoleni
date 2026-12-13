@@ -11,7 +11,8 @@ My name is Nicolas and I'm an AI Engineer based near Geneva, Switzerland.
 - 🛞 [Shore Carbon](https://shore-carbon.com): my own brand of carbon MTB wheels.
 - 📣 [Actions Alternatives](https://actions-alternatives.com): civic petitions, with an AI pipeline that turns each one into a short video.
 
-## Outside of code
+## My principles
 
-- 🏔️ Trail running and mountain biking in the Alps
-- 📷 Photography
+- 🤝 Be helpful
+- 🎨 Make beautiful things
+- 🌟 Leave value wherever I go
